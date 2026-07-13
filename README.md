@@ -1,16 +1,16 @@
 # cyber-instruments-soundboard
 An interactive audio soundboard built with HTML, Tailwind CSS, and JavaScript that triggers soulful Bollywood song lines and thumbnails on keypress and click inputs.
-# 🎵 Cyber Instruments Soundboard
+# 🎵 Cyber Instruments Soundboard Studio
 
-An interactive and deeply personalized frontend audio soundboard that maps real-time user inputs to soulful musical sequences. Designed with a premium grid infrastructure, it plays iconic curated soundtracks seamlessly.
+A premium, highly interactive frontend music studio dashboard that allows users to control and loop multiple soulful tracks simultaneously. Architected into a fully custom audio pad matrix with granular play states.
 
 ## 🛠️ Key Features
-- **Dual Input Activation:** Launch track beats directly using synchronized keyboard keys (A, T, D, H) or tactile mouse clicks.
-- **Dynamic UX Key Matching:** Pad layouts are intuitively assigned based on song names (e.g., D key for Duniyaa, T key for Tumko Barish Pasand).
-- **Premium Spotify Aesthetics:** Incorporates dynamic profile avatars and circular image thumbnails directly into the active dashboard workspace.
-- **Offline Reliability:** Architected using direct local path assets to completely bypass browser CORS blockage policies.
+- **Tactile Audio Controls:** Individual song blocks equipped with intuitive on-screen **Play (⏩)** and **Pause (⏸️)** button interfaces for precise playback.
+- **Global Stop System:** Features a master **Stop All Sounds (🛑)** controller located perfectly at the bottom-right corner to instantly clear all active audio nodes.
+- **Premium Spotify-Style Aesthetics:** Implements beautifully rounded responsive image thumbnails for each iconic track layout directly inside the dashboard workspace.
+- **100% Cross-Origin Reliability:** Structured strictly via localized path mechanics to ensure instant media rendering without network latency or stream blockages.
 
 ## 💻 Tech Stack
-- **HTML5:** Modular pad grids and clean skeleton arrangement.
-- **Tailwind CSS:** Neon shadow behaviors, custom color-matched gradients, and reactive scaling transitions.
-- **Vanilla JavaScript:** High-fidelity HTML5 Audio API controls, DOM structure generation, and document state listener mapping loop arrays.
+- **HTML5:** Modular matrix block arrangements and semantic document structure.
+- **Tailwind CSS:** Premium neon text overlays, dark sci-fi glass grids, custom gradient states, and reactive hardware scale transitions.
+- **Vanilla JavaScript:** High-performance HTML5 Audio constructor instantiation, sequential tracking arrays, dynamic element injections, and master toggle playback logic loops.

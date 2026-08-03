@@ -73,7 +73,10 @@ This project focuses on building an interactive browser-based audio experience w
 cyber-instruments-soundboard/
 │
 ├── index.html
+├── Images/
+│   └── ...
 ├── assets/
-│   ├── screenshot.png
-│
+│   └── screenshot.png
+├── songs/
+│   └── ...
 └── README.md

@@ -10,7 +10,7 @@ The project provides a dark, futuristic music-studio interface where users can c
 
 ## 📸 Preview
 
-![Cyber Instruments Soundboard Preview](./assets/screenshot.png)
+![Cyber Instruments Soundboard Preview](assets/screenshot.png)
 
 ## ✨ Features
 

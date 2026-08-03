@@ -6,7 +6,7 @@ The project provides a dark, futuristic music-studio interface where users can c
 
 ## 🌐 Live Demo
 
-👉 **[View Live Demo](YOUR_GITHUB_IO_LINK_HERE)**
+👉 **[View Live Demo](https://uh-digital.github.io/cyber-instruments-soundboard/)**
 
 ## 📸 Preview
 
